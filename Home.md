@@ -1,1 +1,1 @@
-Welcome to the wfdb-x wiki!
+Welcome to the wfdb-x wiki! Refer to the [WFDB-x User's Manual (PDF)](https://github.com/alphanumericslab/wfdb-x/blob/main/docs/user-manual/wfdb-x-user-manual.pdf) for detailed toolbox features and examples.
