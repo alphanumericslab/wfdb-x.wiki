@@ -1,5 +1,3 @@
-# WFDB-x Cheat Sheet: Reading and Writing Records and Annotations
-
 The most common tasks in each of the seven languages. Every function, option
 and tool is documented in the
 **[WFDB-x User's Manual (PDF)](https://github.com/alphanumericslab/wfdb-x/blob/main/docs/user-manual/wfdb-x-user-manual.pdf)**,
